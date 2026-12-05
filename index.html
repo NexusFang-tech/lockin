@@ -783,6 +783,58 @@ body:has(.ss-pill) .content{padding-bottom:84px}
 .lr-tx{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.lr-tx b{font-size:14px;font-weight:600}.lr-tx i{font-style:normal;font-size:12px;color:var(--text2)}
 .lr-b{display:flex;gap:6px}.lr-b .pill-btn{width:40px;padding:0;font-size:18px}
 
+/* ═══ v14 — Phase 2, library, cardio, dinner reserve, recipes, shopping ═══ */
+.chip.on{background:var(--cyan);border-color:var(--cyan);color:#06222A}
+.chips-row.wrap{flex-wrap:wrap;overflow:visible}
+.lib-chips{margin-bottom:8px}
+.lib .pg-main i{display:block}
+.lib-ic{width:22px;flex-shrink:0;padding-top:2px}
+.prog-pick{display:grid;gap:8px}
+.pp{display:grid;gap:2px;text-align:left;padding:12px 14px;border-radius:14px;border:1px solid var(--border);background:var(--surface2);color:var(--text);cursor:pointer;font-family:inherit}
+.pp b{font-size:15px}.pp span{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--cyan)}.pp i{font-style:normal;font-size:13px;color:var(--text2);line-height:1.4}
+.pp.on{border-color:var(--cyan);box-shadow:0 0 0 1px var(--cyan) inset;background:rgba(46,230,245,.06)}
+.cw-row{display:flex;align-items:center;gap:12px;padding:12px 14px;margin:0 0 14px;border-radius:16px;background:var(--surface);border:1px solid var(--border)}
+.cw-tx{display:grid;gap:2px;min-width:92px}.cw-tx b{font-size:22px;font-family:var(--font-mono,'JetBrains Mono',monospace)}.cw-tx b span{font-size:13px;color:var(--text2)}.cw-tx em{font-style:normal;font-size:11px;font-weight:700;color:#3DF5A0}
+.cw-dots{flex:1;display:flex;gap:4px;justify-content:center;min-width:0}
+.cw-d{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:700;color:var(--text2);background:var(--surface2);border:1px solid var(--border)}
+.cw-d.on{background:#3DF5A0;border-color:#3DF5A0;color:#062417}.cw-d.fut{opacity:.45}
+.cw-row .pill-btn{height:34px;padding:0 12px}
+@media (max-width:380px){.cw-d{width:18px;height:18px;font-size:9px}.cw-dots{gap:3px}.cw-tx{min-width:80px}}
+.dr{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;margin:0 0 12px;border-radius:16px;background:var(--surface);border:1px solid var(--border)}
+.dr>div{display:grid;gap:2px;min-width:0}.dr b{font-size:22px;font-family:var(--font-mono,'JetBrains Mono',monospace);color:#3DF5A0}.dr i{font-style:normal;font-size:13px;color:var(--text2);line-height:1.4}
+.dr.warn{border-color:rgba(255,181,71,.45)}.dr.warn b{color:#FFB547}
+.dr-tag{flex-shrink:0;font-size:12px;font-weight:700;padding:5px 10px;border-radius:12px;border:1px solid #3DF5A0;color:#3DF5A0}
+.rx-strip{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 16px}
+.rx-strip button{display:flex;align-items:center;gap:10px;text-align:left;padding:12px;border-radius:14px;border:1px solid var(--border);background:var(--surface);color:var(--text);cursor:pointer;font-family:inherit;min-width:0}
+.rx-strip span{display:grid;gap:1px;min-width:0}.rx-strip b{font-size:14px}.rx-strip i{font-style:normal;font-size:12px;color:var(--text2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rx{display:grid;gap:3px;width:100%;text-align:left;padding:12px 14px;margin-bottom:8px;border-radius:14px;border:1px solid var(--border);background:var(--surface2);color:var(--text);cursor:pointer;font-family:inherit}
+.rx-h{display:flex;justify-content:space-between;gap:10px;align-items:baseline}.rx-h b{font-size:15px}.rx-h .mono{flex-shrink:0;color:var(--cyan);font-size:13px}
+.rx-by{font-size:12px;font-weight:700;color:#FFB547}.rx i{font-style:normal;font-size:13px;color:var(--text2);line-height:1.4}.rx-meta{font-size:12px;color:var(--text3,#8A93A7)}
+.rx-mac{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:12px}
+.rx-mac div{display:grid;gap:2px;text-align:center;padding:10px 4px;border-radius:12px;background:var(--surface2);border:1px solid var(--border)}
+.rx-mac b{font-size:18px;font-family:var(--font-mono,'JetBrains Mono',monospace)}.rx-mac span{font-size:11px;color:var(--text2)}
+.rx-src{font-size:13px;color:var(--text2);line-height:1.5;margin-bottom:10px}.rx-src a{color:var(--cyan);font-weight:700;text-decoration:none}
+.rx-ul,.rx-ol{margin:0 0 12px;padding-left:20px;font-size:14px;line-height:1.55;color:var(--text)}.rx-ol li{margin-bottom:4px}
+.jk,.fd{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid var(--border)}
+.jk>div,.fd>div{display:grid;gap:2px;min-width:0}.jk b,.fd b{font-size:14px}.jk i,.fd i{font-style:normal;font-size:12px;color:var(--text2)}
+.fd .pill-btn{height:32px;padding:0 12px;font-size:12px}
+.pl-food em.arch{font-style:normal;font-size:10px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:var(--text2);border:1px solid var(--border);border-radius:6px;padding:1px 5px;margin-left:4px}
+.sh{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--border)}
+.sh-ck{width:26px;height:26px;flex-shrink:0;border-radius:8px;border:1.5px solid var(--border);background:var(--surface2);color:#062417;display:grid;place-items:center;cursor:pointer}
+.sh.done .sh-ck{background:#3DF5A0;border-color:#3DF5A0}
+.sh-n{flex:1;min-width:0;display:grid;gap:1px;font-size:14px;cursor:pointer}.sh-n i{font-style:normal;font-size:11px;color:var(--text2)}
+.sh.done .sh-n{color:var(--text2);text-decoration:line-through}
+#sh-aisle{height:44px;border-radius:10px;background:var(--surface2);color:var(--text);border:1px solid var(--border);padding:0 8px;font-family:inherit}
+.p2-top{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-bottom:12px}
+.p2-st{font-size:12px;font-weight:700;padding:5px 10px;border-radius:12px;border:1px solid;text-align:right}
+.tier{margin-bottom:10px}.tier-h{display:flex;justify-content:space-between;font-size:13px;color:var(--text2);margin-bottom:5px}
+.ck{width:100%;border-collapse:collapse;margin-top:6px;font-size:13px}
+.ck th{text-align:left;font-size:11px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--text2);padding:6px 4px;border-bottom:1px solid var(--border)}
+.ck td{padding:7px 4px;border-bottom:1px solid var(--border)}.ck td:first-child{color:var(--text2)}
+.p1{font-size:12px;color:var(--text2);line-height:1.5;margin-top:10px;padding-top:10px;border-top:1px dashed var(--border)}
+.p2-ban{display:flex;gap:10px;align-items:flex-start;padding:10px 14px;margin:0 0 14px;border-radius:14px;border:1px solid rgba(255,216,102,.35);background:rgba(255,216,102,.06);font-size:13px;line-height:1.45;color:var(--text)}
+.p2-ban svg{flex-shrink:0;margin-top:1px}
+
 </style>
 </head>
 <body>
@@ -1937,7 +1989,7 @@ function weeklyReview(offset){
   const defs=logged.map(x=>dayEnergy(x)).filter(e=>e.deficit!=null);
   const defAvg=wavg(defs.map(e=>e.deficit));
   const sess={};let total=0;
-  past.forEach(x=>(d.workouts[x]||[]).forEach(w=>{const t=sessionTypeOf(w);const k=t==='pb'?({'pb-l1':'Legs','pb-l2':'Legs','pb-u1':'Upper','pb-u2':'Upper','pb-arms':'Arms','pb-cond':'Cardio'}[w.pb]||'Lift'):t?SESSION_TYPES.find(s=>s.key===t).label:(workoutMuscles(w).some(([m])=>m==='cardio')?'Cardio':workoutMuscles(w).some(([m])=>m==='core')?'Core':'Other');sess[k]=(sess[k]||0)+1;total++;}));
+  past.forEach(x=>(d.workouts[x]||[]).forEach(w=>{const t=sessionTypeOf(w);const k=t==='pb'?({'pb-l1':'Legs','pb-l2':'Legs','pb-u1':'Upper','pb-u2':'Upper','pb-arms':'Arms','pb-cond':'Cardio'}[w.pb]||PB_DAY_GROUP[w.pb]||'Lift'):t?SESSION_TYPES.find(s=>s.key===t).label:(workoutMuscles(w).some(([m])=>m==='cardio')?'Cardio':workoutMuscles(w).some(([m])=>m==='core')?'Core':'Other');sess[k]=(sess[k]||0)+1;total++;}));
   const prs=[];past.forEach(x=>prsOn(x).forEach(n=>prs.push(n)));
   const waistIn=Object.keys(d.waist||{}).filter(x=>x>=ws&&x<=we).sort();
   const thisAvg=wavg(wThis),prevAvg=wavg(wPrev);
@@ -3082,7 +3134,7 @@ function renderModal(){
   if(!state.modal)return '';
   let title='',body='';
   const m12=renderModal12();if(m12){title=m12.title;body=m12.body;}
-  {const x=state.modal==='log'?renderLogSheet():state.modal==='sore'?renderSoreModal():state.modal==='sess-finish'?renderFinishModal():state.modal==='train-history'?renderTrainHistory():state.modal==='welcome'?renderWelcome():null;if(x){title=x.title;body=x.body;}}
+  {const x=state.modal==='log'?renderLogSheet():state.modal==='sore'?renderSoreModal():state.modal==='sess-finish'?renderFinishModal():state.modal==='train-history'?renderTrainHistory():state.modal==='welcome'?renderWelcome():state.modal==='recipes'?renderRecipesModal():state.modal==='recipe'?renderRecipeModal():state.modal==='shop'?renderShopModal():state.modal==='walk'?renderWalkModal():state.modal==='foods'?renderFoodsModal():null;if(x){title=x.title;body=x.body;}}
 
   if(state.modal==='add-meal'){
     title='Log Meal — '+fmtDate(getVD());
@@ -3115,6 +3167,7 @@ function renderModal(){
     body=`<p style="color:var(--text2);font-size:13px;margin-bottom:12px">${w.desc||''}</p>
       ${w.exercises?`<div style="font-family:var(--font-ui);font-size:11px;font-weight:700;letter-spacing:2px;color:var(--text2);margin-bottom:8px">TAP AN EXERCISE TO LOG SETS · SAVES AS YOU GO</div>`+renderLogger(w):`<p style="font-size:13px;color:var(--text2)">${w.desc||w.duration||''}</p>`}
       <div style="height:1px;background:var(--border);margin:16px 0"></div>
+      ${w.exercises&&w.id&&!w.isCore?`<button class="btn btn-primary" style="margin-bottom:12px" onclick="state.modal=null;state.selectedWorkout=null;startSession('${w.id}')">Start live session</button><p class="cal-note" style="margin:-4px 0 12px">Or log it after the fact:</p>`:''}
       <div class="form-group"><label>Duration (min)</label><input type="number" id="log-duration" placeholder="45" inputmode="numeric"></div>
       <div class="form-group"><label>Active Calories (Apple Watch)</label><input type="number" id="log-calories" placeholder="500" inputmode="numeric"></div>
       <button class="btn btn-primary" onclick="logWorkout()">Log Workout for ${fmtDate(getVD())}</button>`;
@@ -3320,12 +3373,14 @@ function importData(e){
             short:mergeGoals((state.data.goals||{}).short,(imp.goals||{}).short),
             long:mergeGoals((state.data.goals||{}).long,(imp.goals||{}).long)
           },
-          soreness:{...(state.data.soreness||{}),...(imp.soreness||{})}
+          soreness:{...(state.data.soreness||{}),...(imp.soreness||{})},
+          shop:(imp.shop&&Array.isArray(imp.shop.items)&&imp.shop.items.length)?imp.shop:(state.data.shop||{items:[]})
         };
         if(!(imp.config||{}).fix13)state.data.config.fix13=false;
         try{fixData13(state.data);}catch(e){console.warn('LOCK IN: v13 data fix skipped',e);}
         try{fixData131(state.data);}catch(e){}
         try{state.data.config.v132=false;fixData132(state.data);state.data.config.onboarded=true;pbCustomize();}catch(e){}
+        try{v14AfterImport(imp);}catch(e){console.warn('LOCK IN: v14 import fix skipped',e);}
         Object.values(imp.meals||{}).forEach(a=>(a||[]).forEach(m=>{if(m&&m.t===undefined)m.t='';}));
         save();render();
         if(photosInIDB)idbPutAll(state.data.photos).catch(()=>{});
@@ -5047,7 +5102,7 @@ function estMinutes(ex){let m=8;ex.forEach(e=>{const sc=parseScheme(e.sets);if(s
 function renderPlanCard(){
   const p=dailyPlan();if(!p)return '';const n=p.n;const r=p.r;
   const lifts=pbOrder().filter(id=>id!=='pb-cond');const pos=lifts.indexOf(r.id);
-  const kicker=p.recovery?'Recovery day':n.isTomorrow?'Up next · tomorrow':r.id==='pb-cond'?'Next up · optional day 6':`Next up · day ${pos+1} of 5`;
+  const kicker=p.recovery?'Recovery day':n.isTomorrow?'Up next · tomorrow':r.id==='pb-cond'?`Next up · optional day ${pbOrder().length}`:`Next up · day ${pos+1} of ${lifts.length}`;
   const bars=pbOrder().map(id=>{const done=n.thisWeek.some(s=>s.id===id);const isNext=id===r.id;return `<span style="background:${done?C2.green:isNext?C2.accent:C2.line}"></span>`;}).join('');
   const ex=sessionExercises(p);const top=p.items.find(i=>i.ex.role==='top'&&i.status!=='skip');
   let topRow='';
@@ -5622,6 +5677,525 @@ liftSuggestion=function(name,sc,before){
   }
   return __liftSuggestionBase(name,sc,before);
 };
+
+// ═══════════════════════════════════════════
+// v14 — Phase 2 (2027): new baseline weigh-in, base + stretch goals, 190 g protein
+//       Food library cleanup (staples only; the rest archived, never deleted) · dinner reserve for home-cooked dinners
+//       Programs: Powerbuilding · Push/Pull/Legs · Full Body ×3 — plus a workout library by zone and place
+//       Cardio logging (AM walks, two-a-days) · recipes & protein hacks with sources · weekly shopping list
+// ═══════════════════════════════════════════
+const P2_START='2026-12-09',P2_END='2027-12-31';
+const RECIPES=[{"id": "hemsworth-bake", "name": "Smoky Chicken & Tomato Pasta Bake", "by": "Chris Hemsworth · Centr", "src": "https://www.yahoo.com/lifestyle/chris-hemsworth-shared-delicious-quick-152655102.html", "srcNote": "Hemsworth posted this Centr recipe on Instagram; reported by Insider.", "serves": 4, "mins": 45, "tags": ["coach", "dinner", "prep"], "blurb": "A real dinner you can both eat. 47 g of protein a plate, and it reheats well for lunches.", "cal": 515, "pro": 47, "ing": ["7 oz penne", "2 tsp olive oil", "1 onion, diced", "2 garlic cloves", "4 tsp smoked paprika", "1 tsp dried oregano", "1 tbsp balsamic vinegar", "2 cups tomato passata", "14 oz cooked chicken breast, shredded", "½ cup grated parmesan", "½ cup grated mozzarella", "Fresh basil"], "steps": ["Heat the oven to 350°F. Boil the penne until al dente, drain, toss with half the oil.", "Soften the onion and garlic in the rest of the oil (4 min). Stir in paprika and oregano.", "Add balsamic and passata, simmer. Stir in chicken, parmesan and pasta.", "Into a baking dish, top with mozzarella, bake ~12 min until bubbling. Rest 5 min, add basil."], "shop": [{"n": "penne (dry)", "a": "Pantry"}, {"n": "olive oil", "a": "Pantry"}, {"n": "yellow onion", "a": "Produce"}, {"n": "garlic", "a": "Produce"}, {"n": "smoked paprika", "a": "Pantry"}, {"n": "dried oregano", "a": "Pantry"}, {"n": "balsamic vinegar", "a": "Pantry"}, {"n": "tomato passata", "a": "Pantry"}, {"n": "chicken breast (cooked weight)", "a": "Protein"}, {"n": "grated parmesan", "a": "Dairy & eggs"}, {"n": "shredded part-skim mozzarella", "a": "Dairy & eggs"}, {"n": "fresh basil", "a": "Produce"}]}, {"id": "hemsworth-shake", "name": "Banana-Date Protein Shake", "by": "Chris Hemsworth · via his chef Dan Churchill", "src": "https://manofmany.com/culture/fitness/chris-hemsworth-chef-physique", "srcNote": "Churchill named it one of Chris's go-to drinks in a Centr video.", "serves": 1, "mins": 3, "tags": ["coach", "breakfast", "snack"], "blurb": "Thor's go-to shake. Dates make it taste like a milkshake.", "cal": 400, "pro": 29, "ing": ["1 banana", "2 Medjool dates, pitted", "1½ cups almond milk", "1 serving whey protein", "Ice"], "steps": ["Blend everything until smooth."], "shop": [{"n": "banana", "a": "Produce"}, {"n": "Medjool dates", "a": "Produce"}, {"n": "unsweetened almond milk", "a": "Dairy & eggs"}, {"n": "whey protein (Naked Whey, 30 g serving)", "a": "Protein"}]}, {"id": "arnold-oats", "name": "High-Protein Overnight Oats", "by": "Arnold Schwarzenegger · Pump Club", "src": "https://www.aol.com/surprisingly-delicious-breakfast-arnold-schwarzenegger-184500313.html", "srcNote": "Ingredients from Arnold's newsletter (via Parade). The article lists no amounts — these are LOCK IN's, sized for your protein target.", "serves": 1, "mins": 5, "tags": ["coach", "breakfast", "prep"], "blurb": "Make it the night before. Breakfast is done before you wake up.", "cal": 615, "pro": 52, "ing": ["½ cup rolled oats", "½ cup milk", "1 tbsp chia seeds", "1 tbsp peanut butter", "½ banana", "½ cup Greek yogurt", "1 serving whey protein"], "steps": ["Mix everything in a jar, shake, cover.", "Refrigerate overnight. Top with the other half of the banana."], "shop": [{"n": "old-fashioned rolled oats", "a": "Pantry"}, {"n": "whole milk", "a": "Dairy & eggs"}, {"n": "chia seeds", "a": "Pantry"}, {"n": "peanut butter", "a": "Pantry"}, {"n": "banana", "a": "Produce"}, {"n": "plain nonfat Greek yogurt", "a": "Dairy & eggs"}, {"n": "whey protein (Naked Whey, 30 g serving)", "a": "Protein"}]}, {"id": "doucette-ft", "name": "Anabolic French Toast", "by": "Greg Doucette · IFBB pro, \"anabolic kitchen\"", "src": "https://www.buymeacoffee.com/p/742918", "srcNote": "His staple: egg whites instead of whole eggs, sweetener instead of sugar.", "serves": 1, "mins": 12, "tags": ["coach", "breakfast"], "blurb": "Four slices of French toast for under 500 calories, with yogurt on top.", "cal": 495, "pro": 47, "ing": ["1 cup liquid egg whites", "4 slices white bread", "1 tsp cinnamon", "1 tsp vanilla", "1 packet sweetener", "½ cup Greek yogurt (topping)", "2 tbsp sugar-free syrup"], "steps": ["Whisk egg whites, cinnamon, vanilla and sweetener.", "Soak each slice, cook in a sprayed pan 2–3 min a side.", "Top with Greek yogurt and sugar-free syrup."], "shop": [{"n": "liquid egg whites", "a": "Dairy & eggs"}, {"n": "white sandwich bread", "a": "Pantry"}, {"n": "cinnamon", "a": "Pantry"}, {"n": "vanilla extract", "a": "Pantry"}, {"n": "zero-cal sweetener", "a": "Pantry"}, {"n": "plain nonfat Greek yogurt", "a": "Dairy & eggs"}, {"n": "sugar-free syrup", "a": "Pantry"}]}, {"id": "ritchson-shake", "name": "Green Post-Workout Shake", "by": "Alan Ritchson · Men's Health fridge tour", "src": "https://generationiron.com/alan-ritchson-full-tour-fridge-home-gym/", "srcNote": "Reacher's post-workout shake ingredients. Amounts are LOCK IN's.", "serves": 1, "mins": 4, "tags": ["coach", "snack"], "blurb": "Reacher's post-lift shake. 60 g protein, and the spinach disappears.", "cal": 495, "pro": 60, "ing": ["1½ cups almond milk", "2 servings whey protein", "3 handfuls spinach", "1 tbsp peanut butter", "1 tbsp cacao", "¼ avocado", "Ice"], "steps": ["Blend on high until no spinach flecks remain."], "shop": [{"n": "unsweetened almond milk", "a": "Dairy & eggs"}, {"n": "whey protein (Naked Whey, 30 g serving)", "a": "Protein"}, {"n": "baby spinach", "a": "Produce"}, {"n": "peanut butter", "a": "Pantry"}, {"n": "unsweetened cacao powder", "a": "Pantry"}, {"n": "avocado", "a": "Produce"}]}, {"id": "smash-tacos", "name": "Lean Smash Burger Tacos", "by": "Viral TikTok trend (made lean)", "src": "https://abcnews.go.com/food/story/big-mac-style-smash-burger-tacos-latest-viral-101715831", "srcNote": "The trend is everywhere; this version uses 93/7 beef and low-carb tortillas.", "serves": 4, "mins": 20, "tags": ["dinner", "hack", "prep"], "blurb": "Beef smashed right onto the tortilla, seared crisp, folded. Two tacos a serving.", "cal": 405, "pro": 39, "ing": ["1 lb 93/7 ground beef, in 8 balls", "8 low-carb 6\" tortillas", "8 ultra-thin cheddar slices", "2 tbsp light mayo", "1 tbsp ketchup", "1 tbsp relish", "1 tsp mustard", "Lettuce, pickles, diced onion"], "steps": ["Press a beef ball flat onto each tortilla, to the edges. Salt and pepper.", "Beef-side down in a hot pan 3 min until crusty. Flip, add cheese, 1 min.", "Mix mayo, ketchup, relish and mustard for the sauce. Top, fold, eat."], "shop": [{"n": "93/7 lean ground beef", "a": "Protein"}, {"n": "low-carb 6-inch tortillas", "a": "Pantry"}, {"n": "ultra-thin cheddar slices", "a": "Dairy & eggs"}, {"n": "light mayo", "a": "Pantry"}, {"n": "ketchup", "a": "Pantry"}, {"n": "dill relish", "a": "Pantry"}, {"n": "yellow mustard", "a": "Pantry"}, {"n": "shredded lettuce, pickles, onion", "a": "Produce"}]}, {"id": "protein-pudding", "name": "Greek Yogurt Protein Pudding", "by": "LOCK IN hack", "src": "", "srcNote": "", "serves": 1, "mins": 2, "tags": ["hack", "snack", "dessert"], "blurb": "48 g protein in two minutes. Casein makes it thicker than whey.", "cal": 255, "pro": 48, "ing": ["1 cup plain Greek yogurt", "1 serving whey or casein", "Cinnamon or cocoa"], "steps": ["Stir the protein into the yogurt until smooth. Chill 10 minutes if you can wait."], "shop": [{"n": "plain nonfat Greek yogurt", "a": "Dairy & eggs"}, {"n": "whey protein (Naked Whey, 30 g serving)", "a": "Protein"}, {"n": "cinnamon", "a": "Pantry"}]}, {"id": "proffee", "name": "Protein Iced Coffee", "by": "LOCK IN hack", "src": "", "srcNote": "", "serves": 1, "mins": 1, "tags": ["hack", "breakfast", "snack"], "blurb": "Your coffee and 30 g of protein in one cup.", "cal": 165, "pro": 30, "ing": ["Cold brew or espresso over ice", "1 Premier Protein shake (vanilla or caramel)"], "steps": ["Pour the shake over iced coffee. That's it."], "shop": [{"n": "cold brew coffee", "a": "Pantry"}, {"n": "Premier Protein shake", "a": "Bars & shakes"}]}, {"id": "creami", "name": "Protein Ice Cream (Ninja Creami)", "by": "LOCK IN hack", "src": "", "srcNote": "Needs a Ninja Creami (not the blender).", "serves": 1, "mins": 5, "tags": ["hack", "dessert"], "blurb": "A whole pint for under 200 calories. Freeze it the day before.", "cal": 185, "pro": 30, "ing": ["1 Premier Protein shake", "1 tbsp sugar-free pudding mix"], "steps": ["Whisk pudding mix into the shake, pour in the pint, freeze 24 h.", "Spin on Lite Ice Cream. Re-spin with a splash of milk if powdery."], "shop": [{"n": "Premier Protein shake", "a": "Bars & shakes"}, {"n": "sugar-free pudding mix", "a": "Pantry"}]}, {"id": "proats", "name": "Egg-White Protein Oats", "by": "LOCK IN hack", "src": "", "srcNote": "", "serves": 1, "mins": 6, "tags": ["hack", "breakfast"], "blurb": "Whisking egg whites into oats makes them fluffy and doubles the protein.", "cal": 390, "pro": 44, "ing": ["½ cup rolled oats", "½ cup liquid egg whites", "½ banana, sliced", "Cinnamon", "1 serving whey (stir in after cooking)"], "steps": ["Microwave oats with ¾ cup water, 90 s.", "Whisk in egg whites, microwave 60–90 s more, stirring halfway.", "Stir in whey off the heat, top with banana."], "shop": [{"n": "old-fashioned rolled oats", "a": "Pantry"}, {"n": "liquid egg whites", "a": "Dairy & eggs"}, {"n": "banana", "a": "Produce"}, {"n": "cinnamon", "a": "Pantry"}, {"n": "whey protein (Naked Whey, 30 g serving)", "a": "Protein"}]}, {"id": "cottage-bowl", "name": "Cottage Cheese Power Bowl", "by": "LOCK IN hack", "src": "", "srcNote": "", "serves": 1, "mins": 1, "tags": ["hack", "snack", "breakfast"], "blurb": "24 g protein, zero cooking. Sweet or savory.", "cal": 240, "pro": 24, "ing": ["1 cup 2% cottage cheese", "½ cup berries", "1 tsp honey"], "steps": ["Top and eat. Savory version: everything seasoning and sliced cucumber instead of fruit."], "shop": [{"n": "2% cottage cheese", "a": "Dairy & eggs"}, {"n": "berries", "a": "Produce"}, {"n": "honey", "a": "Pantry"}]}, {"id": "turkey-rollups", "name": "Turkey & Cheese Roll-Ups", "by": "LOCK IN hack", "src": "", "srcNote": "", "serves": 1, "mins": 2, "tags": ["hack", "snack"], "blurb": "The afternoon desk snack: 42 g protein for 255 calories.", "cal": 255, "pro": 42, "ing": ["6 oz deli turkey", "1 cheese stick, split", "Mustard"], "steps": ["Roll turkey slices around strips of cheese with a swipe of mustard."], "shop": [{"n": "deli turkey (oven roasted)", "a": "Protein"}, {"n": "cheese sticks", "a": "Dairy & eggs"}, {"n": "yellow mustard", "a": "Pantry"}]}, {"id": "tuna-snack", "name": "Mayo-Free Tuna Crunch", "by": "LOCK IN hack", "src": "", "srcNote": "", "serves": 1, "mins": 3, "tags": ["hack", "snack"], "blurb": "Greek yogurt instead of mayo, on rice cakes.", "cal": 165, "pro": 22, "ing": ["1 tuna pouch", "2 tbsp Greek yogurt", "1 tsp mustard", "Diced celery", "2 rice cakes"], "steps": ["Mix tuna, yogurt, mustard and celery. Pile on rice cakes."], "shop": [{"n": "tuna pouch (2.6 oz)", "a": "Protein"}, {"n": "plain nonfat Greek yogurt", "a": "Dairy & eggs"}, {"n": "yellow mustard", "a": "Pantry"}, {"n": "celery", "a": "Produce"}, {"n": "rice cakes", "a": "Pantry"}]}, {"id": "freezer-burritos", "name": "Freezer Breakfast Burritos", "by": "LOCK IN meal prep", "src": "", "srcNote": "", "serves": 8, "mins": 40, "tags": ["prep", "breakfast"], "blurb": "Make 8 on Sunday. Microwave 2 minutes from frozen, 44 g protein each.", "cal": 450, "pro": 44, "ing": ["8 low-carb burrito tortillas", "8 eggs", "4 cups liquid egg whites", "8 lean chicken sausage links, sliced", "1 cup shredded cheddar", "1 cup salsa"], "steps": ["Brown the sausage. Scramble eggs and whites soft.", "Divide onto tortillas with cheese and salsa, roll tight.", "Wrap each in foil, freeze. Reheat 2 min (foil off), flip halfway."], "shop": [{"n": "low-carb burrito tortillas", "a": "Pantry"}, {"n": "large eggs", "a": "Dairy & eggs"}, {"n": "liquid egg whites", "a": "Dairy & eggs"}, {"n": "lean chicken sausage links", "a": "Protein"}, {"n": "shredded cheddar", "a": "Dairy & eggs"}, {"n": "salsa", "a": "Pantry"}]}, {"id": "chicken-rice", "name": "Chicken, Rice & Broccoli Bowls", "by": "LOCK IN meal prep · your staple", "src": "", "srcNote": "", "serves": 5, "mins": 45, "tags": ["prep", "dinner"], "blurb": "Your workday lunch, five at a time. Weigh the chicken cooked.", "cal": 560, "pro": 77, "ing": ["40 oz cooked chicken breast (about 3.5 lb raw)", "20 oz cooked jasmine rice", "5 cups broccoli", "Low-sodium soy sauce"], "steps": ["Bake seasoned chicken at 425°F to 165°F inside. Cook rice. Steam broccoli.", "Weigh into 5 containers: 8 oz chicken, 4 oz rice, 1 cup broccoli."], "shop": [{"n": "chicken breast (cooked weight)", "a": "Protein"}, {"n": "jasmine rice (cooked weight)", "a": "Pantry"}, {"n": "broccoli", "a": "Produce"}, {"n": "low-sodium soy sauce", "a": "Pantry"}]}];
+const JULIA_RX=/julia|skillet|fall salad|pear, pecan|greek salad|mac ?(&|and) ?cheese|pulled pork|pulled chicken|chili|broccoli soup/i;
+const STAPLE_FOOD_RX=/baked chicken|chicken breast|white rice|jasmine|\begg|ground beef|ground turkey|chobani|barebells|cheese stick|banana|protein shake|quest|muscle milk|premier|fairlife|whey/i;
+const normFood=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,' ').replace(/\s+/g,' ').trim();
+
+// ── Food library: fix slips, merge duplicates, archive what you don't eat anymore ──
+function foodUse(d){const use={},last={};Object.entries(d.meals||{}).forEach(([day,arr])=>(arr||[]).forEach(m=>(m&&m.items||[]).forEach(it=>{if(!it)return;use[it.fid]=(use[it.fid]||0)+1;if(!last[it.fid]||day>last[it.fid])last[it.fid]=day;})));return {use,last};}
+function fixFoods14(d){
+  if(!d||!Array.isArray(d.myFoods))return;
+  const F=d.myFoods;
+  // protein typed with an extra zero (e.g. 540 g on a 530-cal shake)
+  F.forEach(f=>{if(f&&f.cal>0&&f.pro*4>f.cal*1.3&&(f.pro/10)*4<=f.cal*1.3)f.pro=round1(f.pro/10);});
+  const {use,last}=foodUse(d);
+  const key=f=>normFood(f.name)+'|'+f.unit+'|'+(+f.cal).toFixed(1)+'|'+(+f.pro).toFixed(1);
+  const groups={};F.forEach(f=>{if(f&&f.id)(groups[key(f)]=groups[key(f)]||[]).push(f);});
+  const remap={};
+  Object.values(groups).forEach(g=>{if(g.length<2)return;g.sort((a,b)=>(use[b.id]||0)-(use[a.id]||0)||(b.keep?1:0)-(a.keep?1:0));const k=g[0];
+    g.slice(1).forEach(x=>{remap[x.id]=k.id;if(x.keep)k.keep=true;if(x.arch===false)k.arch=false;if((last[x.id]||'')>(last[k.id]||''))last[k.id]=last[x.id];});});
+  if(Object.keys(remap).length)Object.values(d.meals||{}).forEach(arr=>(arr||[]).forEach(m=>(m&&m.items||[]).forEach(it=>{if(it&&remap[it.fid])it.fid=remap[it.fid];})));
+  d.myFoods=F.filter(f=>f&&!remap[f.id]);
+  // archive only with real history (a new user keeps every starter food)
+  const days=Object.keys(d.meals||{}).filter(k=>(d.meals[k]||[]).length);
+  if(days.length<30)return;
+  const cut=addDays(getToday(),-42),cut2=addDays(getToday(),-14);const recent=[];
+  Object.entries(d.meals).forEach(([day,arr])=>{if(day>=cut)(arr||[]).forEach(m=>{if(!m)return;const ids=new Set((m.items||[]).map(i=>i&&i.fid));recent.push({day,name:normFood(m.name),ids});});});
+  d.myFoods.forEach(f=>{
+    if(f.keep||f.arch!==undefined)return; // you decided already
+    const nm=normFood(f.name);
+    const hits=recent.filter(r=>r.ids.has(f.id)||(nm&&r.name.startsWith(nm)));
+    const staple=hits.length>=2||hits.some(r=>r.day>=cut2);
+    f.arch=!(staple||JULIA_RX.test(f.name)||STAPLE_FOOD_RX.test(f.name));
+  });
+}
+function foodActive(f){return f&&f.arch!==true;}
+
+// ── Phase 2 setup (only for the profile that ran Phase 1: started Jul 8 at 305) ──
+function isPhase1Profile(c){return c&&c.startDate==='2026-07-08'&&+c.startWeight===305;}
+function setupP2(d){
+  const c=d.config;if(c.p2||!isPhase1Profile(c))return false;
+  const ws=Object.keys(d.weights||{}).filter(x=>x<='2026-11-28').sort();
+  const vals=ws.map(x=>+d.weights[x]);const low=vals.length?Math.min(...vals):null;
+  const wk=Object.keys(d.waist||{}).sort();
+  c.phase1={start:'2026-07-08',startW:305,end:'2026-11-28',endW:ws.length?+d.weights[ws[ws.length-1]]:null,low,lowDate:low!=null?ws[vals.indexOf(low)]:null,
+    waist0:wk.length?+d.waist[wk[0]]:null,waist1:wk.length?+d.waist[wk[wk.length-1]]:null};
+  c.p2={start:P2_START,end:P2_END,baseline:false,baseLb:40,stretch:220,protein:Math.max(190,+c.proteinTarget||0),program:'ppl',reserve:800,cardio:3};
+  applyP2Config(c);return true;
+}
+function applyP2Config(c){
+  const p=c.p2;if(!p)return;
+  c.goalWeight=p.stretch;c.leanTarget=p.stretch;c.goalDate=p.end;c.goalLabel='end of 2027';
+  c.proteinTarget=Math.max(+c.proteinTarget||0,p.protein||190);
+  if(p.program)c.program=p.program;
+  if(p.reserve!=null)c.dinnerReserve=p.reserve;
+  if(p.cardio)c.cardioTarget=p.cardio;
+  if(p.baseline){c.startDate=p.startDate;c.startWeight=p.startW;}
+}
+function fixData14(d){
+  if(!d||!d.config)return;
+  try{fixFoods14(d);}catch(e){console.warn('LOCK IN v14 foods',e);}
+  if(d.config.v14)return;
+  setupP2(d);
+  if(d.config.dinnerReserve==null)d.config.dinnerReserve=0;
+  d.config.v14=true;
+}
+// First weigh-in on/after the Phase 2 start date becomes the new start weight.
+function p2Check(){
+  const c=state.data&&state.data.config;if(!c||!c.p2||c.p2.baseline)return;
+  const ws=Object.keys(state.data.weights||{}).filter(x=>x>=c.p2.start).sort();if(!ws.length)return;
+  const day=ws[0],w=+state.data.weights[day];
+  Object.assign(c.p2,{baseline:true,startDate:day,startW:w});c.startDate=day;c.startWeight=w;save();
+}
+// Keep Phase 2 settings in step with what you change in Settings (so an old backup can't undo them).
+function p2Sync(){const c=state.data&&state.data.config;if(!c||!c.p2)return;const p=c.p2;
+  p.stretch=+c.goalWeight||p.stretch;p.protein=+c.proteinTarget||p.protein;p.program=c.program||p.program;p.reserve=c.dinnerReserve!=null?+c.dinnerReserve:p.reserve;p.cardio=+c.cardioTarget||p.cardio;}
+function v14AfterImport(imp){
+  const d=state.data;if(!d.shop||!Array.isArray(d.shop.items))d.shop={items:[]};
+  fixFoods14(d);
+  const c=d.config;
+  if(c.p2&&!((imp&&imp.config)||{}).p2)applyP2Config(c);else setupP2(d);
+  if(!c.v14){if(c.dinnerReserve==null)c.dinnerReserve=0;c.v14=true;}
+  if(state.modal==='welcome')state.modal=null;
+  pbCustomize();
+}
+
+// ── Programs ──
+const PROGRAMS={
+  powerbuilding:{label:'Powerbuilding',days:'5 lifts + optional cardio day',wname:'Powerbuilding',desc:'Upper/Lower + an arms day. One heavy top set, then size work.',
+    long:'Each day opens with one heavy top set plus back-offs for strength, then 8–15-rep work for size. Five lifts a week; the 6th slot (Conditioning + Core) is optional.'},
+  ppl:{label:'Push · Pull · Legs',days:'6 lifts a week',wname:'Push Pull Legs',desc:'Every muscle twice a week — the most volume. The superhero-build split.',
+    long:'Push, Pull, Legs, twice through. Four days open with a heavy top set (bench, deadlift, squat, overhead) and the rest is volume for size. Take Sunday off; the optional 7th slot is cardio + core.'},
+  full3:{label:'Full Body ×3',days:'3 lifts a week',wname:'Full Body',desc:'Whole body each session. For holiday, travel or crunch weeks.',
+    long:'Three full-body days, each built around one big lift. Use it on weeks when five or six sessions won\'t happen — it holds your strength and muscle until life calms down.'}
+};
+const TX=(name,sets,note,x)=>Object.assign({name,sets,note},x||{});
+const PPL_DEF=[
+  {id:'ppl-push1',name:'Push A — Bench',short:'PUSH',desc:'Heavy bench top set + back-offs, incline, shoulders, triceps.',muscles:[['chest','p'],['shoulders','p'],['triceps','p']],exercises:[
+    TX('Flat Bench Press','1×4-6','Ramp up with the warm-ups. ONE all-out set of 4–6, ~1 rep in the tank. Hit 6 → +10 lb (no 2.5s at PF).',{role:'top'}),
+    TX('Flat Bench Press · Back-off','3×6-8','~90% of the top set, same groove, 2 min rest.',{role:'backoff',of:'Flat Bench Press'}),
+    TX('Incline DB Press','3×8-10','30° bench, weight per hand. PF dumbbells stop at 75 — own 75×10, then move to the Smith incline.'),
+    TX('DB Shoulder Press','3×8-10','Seated, weight per hand. Stop just short of lockout to keep the delts loaded.'),
+    TX('Lateral Raises','4×12-15','Width makes everything else look bigger. Lead with the elbows, no swing.'),
+    TX('Tricep Pushdowns','3×10-12','Full lockout, slow return.'),
+    TX('Overhead Tricep Extension (Cable)','2×12-15','Long-head stretch — the part of the triceps that makes the arm look big.')]},
+  {id:'ppl-pull1',name:'Pull A — Deadlift',short:'PULL',desc:'Heavy deadlift top set, pull-ups, cable rows, rear delts, biceps.',muscles:[['back','p'],['biceps','p'],['legs','s'],['shoulders','s']],exercises:[
+    TX('Conventional Deadlift','1×3-5','Wedge in, push the floor away, lock out with the glutes. Hit 5 → +10 lb next time.',{role:'top'}),
+    TX('Conventional Deadlift · Back-off','2×5-6','~85–90% of the top set. Reset every rep.',{role:'backoff',of:'Conventional Deadlift'}),
+    TX('Weighted Pull-ups','3×6-10','Assisted until 10 clean reps unassisted, then add weight.'),
+    TX('Seated Cable Row','3×8-12','Chest up, full stretch forward, squeeze the shoulder blades.'),
+    TX('Face Pulls','3×15-20','Rear delts and shoulder health for all the pressing.'),
+    TX('DB Curls','3×8-12','Weight per hand. Strict, elbows pinned.'),
+    TX('Hammer Curls','2×10-12','Forearms and the outer arm.')]},
+  {id:'ppl-legs1',name:'Legs A — Squat',short:'LEGS',desc:'Heavy squat top set, leg press, hamstrings, lunges, calves, abs.',muscles:[['legs','p'],['core','s']],exercises:[
+    TX('Barbell Back Squat','1×4-6','Brace hard, sit between the hips, hit parallel. Hit 6 → +10 lb next time.',{role:'top'}),
+    TX('Barbell Back Squat · Back-off','3×6-8','~90% of the top set. Same depth every rep.',{role:'backoff',of:'Barbell Back Squat'}),
+    TX('Leg Press','3×10-12','Full depth without the low back peeling off the pad.'),
+    TX('Seated Leg Curl','3×10-12','3-second negative. Hamstrings make the legs look thick from the side.'),
+    TX('Walking Lunges (DB)','2×10/leg','Long stride for your height, torso tall.'),
+    TX('Standing Calf Raises','4×10-15','Pause in the bottom stretch.'),
+    TX('Cable Crunches','3×12-15','Train abs heavy so they show when the fat comes off.')]},
+  {id:'ppl-push2',name:'Push B — Overhead',short:'PRESS',desc:'Heavy overhead press top set, Smith incline, flyes, delts, dips.',muscles:[['shoulders','p'],['chest','p'],['triceps','p']],exercises:[
+    TX('Overhead Press (Barbell)','1×4-6','Standing, glutes squeezed, bar over mid-foot. Hit 6 → +10 lb next time.',{role:'top'}),
+    TX('Overhead Press (Barbell) · Back-off','3×6-8','~90% of the top set. No layback.',{role:'backoff',of:'Overhead Press (Barbell)'}),
+    TX('Smith Incline Press','3×6-8','Upper chest — the armor-plate look.'),
+    TX('Cable Flyes (Low-to-High)','3×12-15','Squeeze at the top, slow stretch.'),
+    TX('Lateral Raises','4×15-20','Higher reps today. Chase the burn.'),
+    TX('Tricep Dips (Machine or Assisted)','3×8-12','Upright torso for triceps. Assisted → bodyweight → weighted.'),
+    TX('Close-Grip Bench Press','2×8-10','Hands shoulder-width. Lockout strength for the bench.')]},
+  {id:'ppl-pull2',name:'Pull B — Width',short:'WIDTH',desc:'Pulldowns, barbell rows, single-arm rows, rear delts, curls.',muscles:[['back','p'],['biceps','p'],['shoulders','s']],exercises:[
+    TX('Lat Pulldown (Wide)','4×8-12','Pull the elbows down to the ribs. This is the V-taper.'),
+    TX('Barbell Row','3×6-8','Overhand, pull to the lower chest, strict.'),
+    TX('Single-Arm DB Row','3×10/side','Brace on the bench, let it stretch at the bottom.'),
+    TX('Rear Delt Cable Flyes','3×15-20','Round shoulders from every angle.'),
+    TX('Incline DB Curls','3×10-12','Full stretch at the bottom.'),
+    TX('Reverse Curls','2×12-15','Forearms. Where the veins come from.')]},
+  {id:'ppl-legs2',name:'Legs B — Hinge',short:'HINGE',desc:'RDLs, hack squat, hip thrusts, hamstrings, calves, hanging abs.',muscles:[['legs','p'],['back','s'],['core','s']],exercises:[
+    TX('Romanian Deadlift','4×8-10','Bar slides down the thighs, hips back, flat back.'),
+    TX('Hack Squat Machine (or Smith Squat)','3×8-10','Quads. Deep and controlled.'),
+    TX('Hip Thrust (Machine or Barbell)','3×8-12','1-second squeeze at the top.'),
+    TX('Seated Leg Curl','3×12-15','Slow negatives.'),
+    TX('Seated Calf Raises','4×12-15','Slow and deep.'),
+    TX('Hanging Leg Raises','3×10-15','No swinging. Straight legs when you can.')]}
+];
+const FULL3_DEF=[
+  {id:'fb-a',name:'Full Body A — Squat',short:'FB·A',desc:'Heavy squat, incline press, pulldowns, hamstrings, delts, abs.',muscles:[['legs','p'],['chest','s'],['back','s'],['shoulders','s'],['core','s']],exercises:[
+    TX('Barbell Back Squat','1×4-6','Hit 6 → +10 lb next time.',{role:'top'}),
+    TX('Barbell Back Squat · Back-off','2×6-8','~90% of the top set.',{role:'backoff',of:'Barbell Back Squat'}),
+    TX('Incline DB Press','3×8-10','30° bench, weight per hand.'),TX('Lat Pulldown (Wide)','3×8-12','Elbows to the ribs.'),
+    TX('Seated Leg Curl','3×10-12','3-second negative.'),TX('Lateral Raises','3×12-15','No swing.'),TX('Cable Crunches','3×12-15','Heavy and slow.')]},
+  {id:'fb-b',name:'Full Body B — Bench',short:'FB·B',desc:'Heavy bench, RDLs, cable rows, leg press, arms.',muscles:[['chest','p'],['legs','p'],['back','s'],['biceps','s'],['triceps','s']],exercises:[
+    TX('Flat Bench Press','1×4-6','Hit 6 → +10 lb next time.',{role:'top'}),
+    TX('Flat Bench Press · Back-off','2×6-8','~90% of the top set.',{role:'backoff',of:'Flat Bench Press'}),
+    TX('Romanian Deadlift','3×8-10','Hips back, flat back.'),TX('Seated Cable Row','3×8-12','Full stretch, hard squeeze.'),
+    TX('Leg Press','3×10-12','Full depth.'),TX('DB Curls','2×10-12','Strict.'),TX('Tricep Pushdowns','2×10-12','Full lockout.')]},
+  {id:'fb-c',name:'Full Body C — Press',short:'FB·C',desc:'Heavy overhead press, hack squat, pull-ups, hip thrusts, arms, abs.',muscles:[['shoulders','p'],['legs','p'],['back','s'],['biceps','s'],['core','s']],exercises:[
+    TX('Overhead Press (Barbell)','1×4-6','Hit 6 → +10 lb next time.',{role:'top'}),
+    TX('Overhead Press (Barbell) · Back-off','2×6-8','~90% of the top set.',{role:'backoff',of:'Overhead Press (Barbell)'}),
+    TX('Hack Squat Machine (or Smith Squat)','3×8-10','Deep and controlled.'),TX('Weighted Pull-ups','3×6-10','Assisted is fine.'),
+    TX('Hip Thrust (Machine or Barbell)','3×8-12','Squeeze at the top.'),TX('Hammer Curls','2×10-12','Neutral grip.'),TX('Hanging Leg Raises','3×10-15','No swing.')]}
+];
+function programMode(){const p=(state.data&&state.data.config&&state.data.config.program)||'powerbuilding';return PROGRAMS[p]?'pb':'classic';}
+function progKey(){const p=state.data.config.program;return PROGRAMS[p]?p:'powerbuilding';}
+function pbCustomize(){
+  if(PB_GYM_JSON==null)PB_GYM_JSON=JSON.stringify(WORKOUTS.pb.map(r=>({...r,exercises:r.exercises.map(e=>{const {_orig,...x}=e;return x;})})));
+  let list;
+  if(gymHome())list=buildHomeProgram();
+  else{const gym=JSON.parse(PB_GYM_JSON);const p=progKey();
+    if(p==='powerbuilding')list=gym;
+    else{const cond={...gym.find(r=>r.id==='pb-cond'),desc:'Optional extra day: Stairmaster or incline walk + a core circuit.'};list=JSON.parse(JSON.stringify(p==='ppl'?PPL_DEF:FULL3_DEF)).concat([cond]);}}
+  WORKOUTS.pb.splice(0,WORKOUTS.pb.length,...list);
+  PB_ORDER.splice(0,PB_ORDER.length,...list.map(r=>r.id));
+  pbCustomizeNotes();
+}
+function setProgram(k){if(!PROGRAMS[k])return;state.data.config.program=k;save();pbCustomize();render();}
+const PB_DAY_GROUP={'ppl-push1':'Push','ppl-push2':'Push','ppl-pull1':'Pull','ppl-pull2':'Pull','ppl-legs1':'Legs','ppl-legs2':'Legs','fb-a':'Full body','fb-b':'Full body','fb-c':'Full body'};
+
+// ── Extra sessions: express workouts + more cardio types ──
+WORKOUTS.express=[
+  {id:'ex-30-full',name:'30-Min Full Body (machines)',desc:'For days that blow up. A machine circuit: 3 rounds, 60 s between rounds.',muscles:[['legs','p'],['chest','p'],['back','p'],['shoulders','s'],['core','s']],exercises:[
+    TX('Smith Squat','3×10','Feet slightly forward, full depth.'),TX('Chest Press Machine','3×10','Controlled, full stretch.'),TX('Lat Pulldown (Wide)','3×10','Elbows to the ribs.'),
+    TX('Seated Leg Curl','3×12','Slow negative.'),TX('Shoulder Press Machine','3×10','No lockout.'),TX('Cable Crunches','3×15','Exhale hard.')]},
+  {id:'ex-35-chestback',name:'35-Min Chest & Back Supersets',desc:'Pair each push with a pull, rest after the pair. Big pump, little time.',muscles:[['chest','p'],['back','p'],['shoulders','s']],exercises:[
+    TX('Incline DB Press','4×10','Superset with the row below.'),TX('Seated Cable Row','4×10','Rest 90 s after the pair.'),
+    TX('Chest Press Machine','3×12','Superset with pulldowns.'),TX('Lat Pulldown (Wide)','3×12','Rest 75 s.'),
+    TX('Cable Flyes (Low-to-High)','3×15','Superset with face pulls.'),TX('Face Pulls','3×15','Rest 60 s.')]},
+  {id:'ex-20-arms',name:'20-Min Arms & Delts Pump',desc:'Tack onto any day, or do it alone. Supersets, 60 s rest.',muscles:[['biceps','p'],['triceps','p'],['shoulders','p']],exercises:[
+    TX('DB Curls','3×12','Superset with pushdowns.'),TX('Tricep Pushdowns','3×12','Full lockout.'),
+    TX('Hammer Curls','3×12','Superset with overhead extensions.'),TX('Overhead Tricep Extension (Cable)','3×12','Full stretch.'),TX('Lateral Raises','3×15-20','Finish with the burn.')]},
+  {id:'ex-25-legs',name:'25-Min Legs, No Barbell',desc:'Machines and dumbbells only — for a packed gym or a tired back.',muscles:[['legs','p']],exercises:[
+    TX('Leg Press','4×12','Full depth.'),TX('Seated Leg Curl','3×12','Slow negative.'),TX('Leg Extension','3×15','Squeeze at the top.'),
+    TX('Walking Lunges (DB)','2×10/leg','Long stride.'),TX('Standing Calf Raises','3×15','Pause at the bottom.')]}
+];
+WORKOUTS.cardio.push(
+  {id:'cardio-walk-out',name:'Outdoor Walk (brisk)',desc:'30–45 min at a pace where you can talk in short sentences. The morning walk before work counts.',duration:'30-45 min'},
+  {id:'cardio-elliptical',name:'Elliptical / Arc Trainer',desc:'Moderate resistance, 25–35 min. Easy on the knees after leg day.',duration:'25-35 min'},
+  {id:'cardio-golf',name:'Golf — Walking 9 Holes',desc:'Walking the course counts as cardio. Log the Watch\'s active calories.',duration:'~2 hr'}
+);
+CARDIO_OPTS.push({name:'Outdoor Walk (brisk)',load:{calves:.5}});
+function cardioGoal(){const t=+(state.data&&state.data.config&&state.data.config.cardioTarget);if(t>0)return t;return goalDir()==='bulk'?2:3;}
+function showWorkoutDetail(category,id){
+  let workout=null;
+  if(category==='gym'){for(const g of WORKOUTS.gym){const f=g.routines.find(r=>r.id===id);if(f){workout={...f,groupName:g.name};break;}}}
+  else if(category==='coreAddon'){const f=WORKOUTS.coreAddon.find(c=>c.id===id);if(f)workout={...f,isCore:true};}
+  else if(category==='pb'){const f=WORKOUTS.pb.find(c=>c.id===id);if(f)workout={...f,pbId:f.id};}
+  else if(Array.isArray(WORKOUTS[category]))workout=WORKOUTS[category].find(c=>c.id===id)||null;
+  if(workout){state.selectedWorkout=workout;state.modal='workout-detail';render();}
+}
+
+// ── Library: every session by zone and place ──
+const LIB_GROUP_ZONES={'Back & Biceps':['back','arms'],'Chest & Triceps':['chest','arms'],'Shoulders & Arms':['shoulders','arms'],'Legs':['legs'],'Core':['core'],'Golf power':['full'],'Cardio':['cardio']};
+const MZ={chest:'chest',back:'back',shoulders:'shoulders',biceps:'arms',triceps:'arms',legs:'legs',core:'core',cardio:'cardio'};
+function libAll(){
+  const out=[];const add=(cat,r,group,place,zones)=>{const ex=Array.isArray(r.exercises)?r.exercises:null;
+    out.push({cat,r,group,place,zones,mins:ex?estMinutes(ex):(parseInt(String(r.duration||'').match(/\d+/))||30),startable:!!(ex&&ex.length)});};
+  const mz=r=>[...new Set((r.muscles||[]).filter(([,k])=>k==='p').map(([m])=>MZ[m]).filter(Boolean))];
+  WORKOUTS.gym.forEach(g=>g.routines.forEach(r=>add('gym',r,g.name,'gym',LIB_GROUP_ZONES[g.name]||['full'])));
+  (WORKOUTS.pfLegs||[]).forEach(r=>add('pfLegs',r,'Legs','gym',['legs']));
+  WORKOUTS.express.forEach(r=>{const z=mz(r);add('express',r,'Express','gym',z.length>=3?[...z,'full']:z);});
+  (WORKOUTS.coreAddon||[]).forEach(r=>add('coreAddon',r,'Core','any',['core']));
+  (WORKOUTS.golfPower||[]).forEach(r=>add('golfPower',r,'Golf power','gym',['full']));
+  WORKOUTS.cardio.forEach(r=>add('cardio',r,'Cardio',/outdoor|golf/i.test(r.name)?'outdoor':'gym',['cardio']));
+  (WORKOUTS.home||[]).forEach(r=>add('home',r,'Home','home',/core/i.test(r.name)?['core']:/upper/i.test(r.name)?['chest','shoulders','arms']:['full']));
+  (WORKOUTS.travel||[]).forEach(r=>add('travel',r,'Travel',r.id==='travel-outdoor'?'outdoor':'road',r.id==='travel-outdoor'?['cardio']:['full']));
+  return out;
+}
+function libFind(id){return libAll().find(x=>x.r.id===id)||null;}
+const LIB_ZONES=[['all','All'],['chest','Chest'],['back','Back'],['shoulders','Shoulders'],['arms','Arms'],['legs','Legs'],['core','Core'],['cardio','Cardio'],['full','Full body']];
+function libPlaces(){return [['any','Anywhere'],['gym',gymName()==='Planet Fitness'?'Planet Fitness':'Gym'],['home','Home'],['road','Hotel / road'],['outdoor','Outdoors']];}
+function setLib(k,v){state[k]=v;render();}
+function renderLibrary(){
+  const z=state.libZone||'all',pl=state.libPlace||'any';
+  const items=libAll().filter(x=>(z==='all'||x.zones.includes(z))&&(pl==='any'||x.place===pl||x.place==='any'));
+  const chips=(arr,cur,k)=>`<div class="chips-row lib-chips">${arr.map(([v,l])=>`<button class="chip ${cur===v?'on':''}" aria-pressed="${cur===v}" onclick="setLib('${k}','${v}')">${l}</button>`).join('')}</div>`;
+  const placeName={gym:gymName()==='Planet Fitness'?'Planet Fitness':'Gym',home:'Home',road:'Hotel / road',outdoor:'Outdoors',any:'Anywhere'};
+  return `<section class="card"><div class="card-title">Workout library</div>
+    <p class="muted" style="margin:-4px 0 10px">Every session in the app, by muscle and by where you are. Your program stays the plan; use these for extra work, short days and travel.</p>
+    ${chips(LIB_ZONES,z,'libZone')}${chips(libPlaces(),pl,'libPlace')}</section>
+    <section class="card lib">${items.length?items.map(x=>`<div class="pg-row"><button class="pg-main" onclick="showWorkoutDetail('${x.cat}','${x.r.id}')"><span class="lib-ic">${x.zones.includes('cardio')?ic(IC.flame,C2.amber,18):ic(IC.bar,C2.accent,18)}</span><span><b>${escapeHTML(x.r.name)}</b><i>${escapeHTML(x.group)} · ${placeName[x.place]} · ~${x.mins} min</i><i>${escapeHTML(x.r.desc||'')}</i></span></button>${x.startable?`<button class="pill-btn" onclick="startSession('${x.r.id}')">Start</button>`:`<button class="pill-btn ghost" onclick="showWorkoutDetail('${x.cat}','${x.r.id}')">Log</button>`}</div>`).join(''):'<div class="empty-state">Nothing matches — try another place.</div>'}</section>`;
+}
+
+// ── Train tab: Today · Program · Library · Strength ──
+function renderTrain(){
+  const seg=state.trainSeg||'body';
+  const tabs=`<div class="seg" role="tablist" aria-label="Train views">${[['body','Today'],['program','Program'],['library','Library'],['strength','Strength']].map(([k,l])=>`<button role="tab" aria-selected="${seg===k}" class="${seg===k?'on':''}" onclick="setTrainSeg('${k}')">${l}</button>`).join('')}</div>`;
+  if(seg==='program')return tabs+renderProgramList();
+  if(seg==='library')return tabs+renderLibrary();
+  if(seg==='strength')return tabs+(gymHome()?renderLadderCard():renderStrengthCard())+renderVolumeCard();
+  const vd=getVD();const sets=renderTodayLifts(vd);
+  return tabs+renderBodyScan()+renderSoreChips()+(programMode()==='pb'?renderPlanCard():renderNextUp())+renderCardioRow(vd)+renderStrengthTiles()+
+    (sets?`<section class="card"><div class="card-title">${vd===getToday()?'Sets logged today':'Sets · '+fmtShort(vd)}</div>${sets}</section>`:'');
+}
+function renderProgramList(){
+  if(gymHome())return renderHomeProgramList();
+  const cur=progKey();const P=PROGRAMS[cur];
+  const pick=`<section class="card"><div class="card-title">Your weekly program</div><div class="prog-pick" role="radiogroup" aria-label="Program">
+    ${Object.entries(PROGRAMS).map(([k,Q])=>`<button class="pp ${cur===k?'on':''}" role="radio" aria-checked="${cur===k}" onclick="setProgram('${k}')"><b>${Q.label}</b><span>${Q.days}</span><i>${Q.desc}</i></button>`).join('')}</div>
+    <p class="muted" style="margin-top:8px">Switch any week. Your lift history and progression carry over — the exercise names are shared.</p></section>`;
+  const list=`<section class="card"><div class="card-title">${P.label}</div>
+    <p class="muted" style="margin:-4px 0 12px">${P.long}${goalDir()==='bulk'?' Bulk mode: one extra set on accessory lifts, and the cardio day becomes rest.':''}</p>
+    ${WORKOUTS.pb.map((r,i)=>`<div class="pg-row"><button class="pg-main" onclick="showWorkoutDetail('pb','${r.id}')"><span class="mono">${i+1}</span><span><b>${escapeHTML(r.name)}</b><i>${escapeHTML(r.desc)}</i></span></button><button class="pill-btn" onclick="startSession('${r.id}')">Start</button></div>`).join('')}
+  </section>`;
+  return pick+list+`<button class="btn btn-secondary" onclick="setTrainSeg('library')">Browse the workout library</button>`;
+}
+function startSession(id){
+  if(state.session&&state.session.rid===id){resumeSession();return;}
+  if(state.session&&!confirm('A session is already running. Replace it? Sets you logged stay saved.'))return;
+  let r=pbRoutine(id),lib=null;
+  if(!r){lib=libFind(id);r=lib&&lib.startable?lib.r:null;}
+  if(!r)return;
+  const p=planRoutine(r,soreMap());
+  const ms=r.muscles||(lib?lib.zones.map(z=>[z==='arms'?'biceps':z==='full'?'legs':z,'p']):null);
+  beginSession(r.id,r.name,sessionExercises(p),p.items.some(i=>i.status!=='ok'),ms);
+  if(lib){state.session.lib={group:lib.group,cat:lib.cat};sessSave();}
+}
+function sessFinish(){
+  const S=state.session;if(!S)return;
+  const dur=parseInt(document.getElementById('sf-min')?.value)||0,cal=parseInt(document.getElementById('sf-cal')?.value)||0;
+  const d=S.date;if(!state.data.workouts[d])state.data.workouts[d]=[];
+  let entry;
+  if(S.rid==='recovery')entry={name:'Active Recovery',routine:'',duration:dur,calories:cal,isCore:false,muscles:[['cardio','p']]};
+  else if(S.lib)entry={name:S.lib.group&&S.lib.group!==S.name?S.lib.group:S.name,routine:S.lib.group&&S.lib.group!==S.name?S.name:'',duration:dur,calories:cal,isCore:false,lib:S.lib.cat,muscles:S.muscles||[]};
+  else entry={name:(PROGRAMS[progKey()]||PROGRAMS.powerbuilding).wname,routine:S.name,duration:dur,calories:cal,isCore:false,pb:S.rid,muscles:S.muscles||(pbRoutine(S.rid)||{}).muscles};
+  state.data.workouts[d].push(entry);
+  pruneLifts(d);state.session=null;state.sessMin=false;state.modal=null;sessSave();save();state.tab='train';window.scrollTo(0,0);render();
+}
+
+// ── Cardio: quick log (AM walks, two-a-days) ──
+const CARDIO_LOG=[['walk','Outdoor walk',4.3],['incline','Incline walk',6.5],['stair','Stairmaster',9],['bike','Bike',6.8],['ellip','Elliptical / Arc',5],['row','Rower',7],['golf','Golf (walking)',4.8]];
+function activePerMin(met){const w=getLatestWeight()||state.data.config.startWeight||200;return (met-1)*(w/2.20462)/60;}
+function renderWalkModal(){
+  const k=state.walkType||'walk';const T0=CARDIO_LOG.find(x=>x[0]===k)||CARDIO_LOG[0];const mins=state.walkMin||30;
+  const est=Math.round(activePerMin(T0[2])*mins/5)*5;const h=new Date().getHours();
+  return {title:'Log cardio — '+fmtShort(getVD()),body:`
+    <div class="chips-row wrap" style="margin-bottom:12px">${CARDIO_LOG.map(([v,l])=>`<button class="chip ${k===v?'on':''}" aria-pressed="${k===v}" onclick="state.walkType='${v}';state.walkMin=+document.getElementById('wk-min').value||30;render()">${l}</button>`).join('')}</div>
+    <div class="row8"><div class="form-group" style="flex:1"><label for="wk-min">Minutes</label><input id="wk-min" type="number" inputmode="numeric" value="${mins}"></div>
+    <div class="form-group" style="flex:1"><label for="wk-cal">Active cal (Watch)</label><input id="wk-cal" type="number" inputmode="numeric" placeholder="≈ ${est}"></div></div>
+    <p class="cal-note" style="margin:-4px 0 12px">Leave calories blank and LOCK IN estimates ~${est} for ${mins} min at your weight. The Watch number is better. ${isViewingToday()&&h<12?'Morning session — counts as your AM cardio.':''}</p>
+    <button class="btn btn-primary" onclick="logCardio()">Save ${escapeHTML(T0[1].toLowerCase())}</button>`};
+}
+function logCardio(){
+  const k=state.walkType||'walk';const T0=CARDIO_LOG.find(x=>x[0]===k)||CARDIO_LOG[0];
+  const mins=parseInt(document.getElementById('wk-min')?.value)||0;if(mins<=0){alert('Enter the minutes.');return;}
+  let cal=parseInt(document.getElementById('wk-cal')?.value);if(!(cal>0))cal=Math.round(activePerMin(T0[2])*mins);
+  const vd=getVD();(state.data.workouts[vd]=state.data.workouts[vd]||[]).push({name:T0[1],routine:'',duration:mins,calories:cal,isCore:false,muscles:[['cardio','p']],cardio:true,slot:isViewingToday()?(new Date().getHours()<12?'am':'pm'):''});
+  state.walkMin=null;state.modal=null;save();render();
+}
+function renderCardioRow(vd){
+  const ws=weekStart(vd);const goal=cardioGoal();const n=cardioWeek(addDays(ws,6)>getToday()?getToday():addDays(ws,6));
+  const dots=[0,1,2,3,4,5,6].map(i=>{const d=addDays(ws,i);const on=cardioOn(d);const fut=d>getToday();return `<span class="cw-d ${on?'on':''} ${fut?'fut':''}" title="${fmtShort(d)}">${'MTWTFSS'[i]}</span>`;}).join('');
+  const am=(state.data.workouts[vd]||[]).some(w=>w.cardio&&w.slot==='am');
+  return `<section class="cw-row"><div class="cw-tx"><span class="lab">Cardio this week</span><b style="color:${n>=goal?C2.green:C2.text}">${n}<span> / ${goal}</span></b>${am?`<em>AM session ✓</em>`:''}</div><div class="cw-dots">${dots}</div><button class="pill-btn" onclick="showModal('walk')">+ Cardio</button></section>`;
+}
+
+// ── Dinner reserve: plan the day around a home-cooked dinner ──
+function walkMinFor(cal){const c=state.data.config;const f=c.scoreBasis==='physio'?(+c.physActiveFactor||0.65):1;const per=activePerMin(4.3)*f;return per>0?Math.ceil(cal/per/5)*5:null;}
+function renderDinnerReserve(vd){
+  const c=state.data.config;const R=+c.dinnerReserve||0;if(!R||goalDir()==='bulk'||vd!==getToday())return '';
+  const calT=c.calorieTarget||2100;const meals=state.data.meals[vd]||[];const eaten=dayIntake(vd);
+  const dinner=meals.filter(m=>mealGroup(m)==='Dinner');
+  if(!dinner.length){const left=calT-R-eaten;
+    if(left>=0)return `<section class="dr"><div><span class="lab">Dinner reserve · ${fmtN(R)}</span><b>${fmtN(left)}</b><i>left for breakfast, lunch &amp; snacks</i></div><span class="dr-tag ok">Dinner covered</span></section>`;
+    const into=-left;const mins=walkMinFor(into);
+    return `<section class="dr warn"><div><span class="lab">Dinner reserve · ${fmtN(R)}</span><b>${fmtN(Math.max(0,R-into))}</b><i>left for dinner — you're ${fmtN(into)} into the reserve.${mins?` A ${mins}-min walk before dinner puts it back.`:''}</i></div></section>`;}
+  const dc=dinner.reduce((a,m)=>a+(m.calories||0),0);const over=eaten-calT;
+  if(over>0&&over<=100)return `<section class="dr"><div><span class="lab">Dinner · ${fmtN(dc)}</span><b>+${fmtN(over)}</b><i>over target — that's noise. Day's done.</i></div><span class="dr-tag ok">Fit</span></section>`;
+  if(over>0){const mins=walkMinFor(over);return `<section class="dr warn"><div><span class="lab">Dinner · ${fmtN(dc)}</span><b>+${fmtN(over)}</b><i>over today's target.${mins?` About ${mins} min of brisk walking covers it — tonight or tomorrow morning.`:''} Don't skip tomorrow's breakfast to make up for it.</i></div></section>`;}
+  return `<section class="dr"><div><span class="lab">Dinner · ${fmtN(dc)}</span><b>${fmtN(-over)}</b><i>under target after dinner</i></div><span class="dr-tag ok">Fit</span></section>`;
+}
+
+// ── Recipes, hacks and Julia's kitchen ──
+const RX_FILTERS=[['all','All'],['coach','Coach picks'],['hack','Hacks'],['breakfast','Breakfast'],['snack','Snacks'],['prep','Meal prep'],['dinner','Dinner'],['julia','Julia\'s kitchen']];
+function juliaFoods(){return myFoods().filter(f=>foodActive(f)&&JULIA_RX.test(f.name)&&f.unit==='oz');}
+function dinnerRoom(){const c=state.data.config;const vd=getVD();const calT=c.calorieTarget||2100;const meals=state.data.meals[vd]||[];
+  const left=Math.max(0,calT-dayIntake(vd));if(meals.some(m=>mealGroup(m)==='Dinner'))return left;const R=+c.dinnerReserve||0;return R>0?Math.min(R,left):left;}
+function renderRecipesModal(){
+  const f=state.rxFilter||'all';const n=shopOpenCount();
+  const chips=`<div class="chips-row" style="margin-bottom:12px">${RX_FILTERS.map(([v,l])=>`<button class="chip ${f===v?'on':''}" aria-pressed="${f===v}" onclick="state.rxFilter='${v}';render()">${l}</button>`).join('')}</div>`;
+  const top=`<button class="btn btn-secondary btn-sm" style="margin-bottom:12px" onclick="showModal('shop')">Shopping list${n?` · ${n}`:''}</button>`;
+  if(f==='julia'){const room=dinnerRoom();const J=juliaFoods();
+    return {title:'Recipes & hacks',body:top+chips+`<p class="muted" style="margin-bottom:10px">Her dinners stay on the menu. Weigh your plate and LOCK IN logs it exactly. ${room?`You have room for about <b>${fmtN(room)}</b> at dinner today.`:''}</p>
+      ${J.length?J.map(x=>{const oz=room&&x.cal>0?Math.floor(room/x.cal):null;return `<div class="jk"><div><b>${escapeHTML(x.name)}</b><i>${x.cal} cal · ${x.pro} g protein per oz${oz?` · up to ~${oz} oz fits`:''}</i></div><button class="pill-btn" onclick="weighFood('${x.id}')">Weigh</button></div>`;}).join(''):'<div class="empty-state">Add her dishes as per-oz foods (Weigh &amp; Log → New food) and they show up here.</div>'}`};}
+  const list=RECIPES.filter(r=>f==='all'||r.tags.includes(f));
+  return {title:'Recipes & hacks',body:top+chips+list.map(r=>`<button class="rx" onclick="state.rxId='${r.id}';showModal('recipe')"><div class="rx-h"><b>${escapeHTML(r.name)}</b><span class="mono">${r.cal} · ${r.pro}g</span></div><span class="rx-by">${escapeHTML(r.by)}</span><i>${escapeHTML(r.blurb)}</i><span class="rx-meta">${r.mins} min · ${r.serves>1?`makes ${r.serves} servings`:'1 serving'}</span></button>`).join('')+
+    `<p class="cal-note" style="margin-top:8px">Calories and protein are per serving, worked out by LOCK IN from each ingredient (USDA and label values). Coach recipes link to where they were published.</p>`};
+}
+function weighFood(fid){state.plate=[{fid,amt:''}];state.plateQ='';state.plateReturn=true;state.modal='plate';render();setTimeout(()=>{const el=document.querySelector('.pl-amt');if(el)el.focus();},60);}
+function renderRecipeModal(){
+  const r=RECIPES.find(x=>x.id===state.rxId);if(!r)return {title:'Recipe',body:''};
+  return {title:r.name,body:`<p class="muted" style="margin:-6px 0 12px">${escapeHTML(r.blurb)}</p>
+    <div class="rx-mac"><div><b>${r.cal}</b><span>cal / serving</span></div><div><b>${r.pro}g</b><span>protein</span></div><div><b>${r.serves}</b><span>${r.serves>1?'servings':'serving'}</span></div><div><b>${r.mins}</b><span>min</span></div></div>
+    <p class="rx-src">${r.src?`<a href="${r.src}" target="_blank" rel="noopener">${escapeHTML(r.by)} ↗</a>`:`<b>${escapeHTML(r.by)}</b>`}${r.srcNote?` — ${escapeHTML(r.srcNote)}`:''}</p>
+    <div class="db-h">Ingredients</div><ul class="rx-ul">${r.ing.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ul>
+    <div class="db-h">Steps</div><ol class="rx-ol">${r.steps.map(x=>`<li>${escapeHTML(x)}</li>`).join('')}</ol>
+    <button class="btn btn-primary" onclick="logRecipe('${r.id}')">Log 1 serving · ${r.cal} cal · ${r.pro}g</button>
+    <div class="row8" style="margin-top:10px"><button class="btn btn-secondary btn-sm" style="flex:1" onclick="shopAddRecipe('${r.id}')">Add to shopping list</button><button class="btn btn-secondary btn-sm" style="flex:1" onclick="addFavorite('${escapeHTML(r.name).replace(/'/g,"\\'")}',${r.cal},${r.pro});save();alert('Saved to Quick add.')">★ Quick add</button></div>
+    <button class="link-btn" style="display:block;margin:10px auto 0" onclick="showModal('recipes')">‹ All recipes</button>`};
+}
+function logRecipe(id){const r=RECIPES.find(x=>x.id===id);if(!r)return;const vd=getVD();(state.data.meals[vd]=state.data.meals[vd]||[]).push({name:r.name+' (1 serving)',calories:r.cal,protein:r.pro,src:'home'});state.modal=null;save();render();}
+
+// ── Shopping list ──
+const SHOP_STAPLES=[['Chicken breast (3–4 lb)','Protein'],['Naked Whey','Protein'],['Chobani 20 g cups','Dairy & eggs'],['Cheese sticks','Dairy & eggs'],['Eggs + liquid egg whites','Dairy & eggs'],['Whole milk','Dairy & eggs'],['Barebells bars','Bars & shakes'],['Protein shakes (Quest / Premier)','Bars & shakes'],['Bananas','Produce'],['Broccoli','Produce'],['Jasmine rice','Pantry']];
+const AISLES=['Protein','Dairy & eggs','Produce','Bars & shakes','Pantry','Frozen','Other'];
+function shopList(){const d=state.data;if(!d.shop||!Array.isArray(d.shop.items))d.shop={items:[]};return d.shop.items;}
+function shopOpenCount(){return shopList().filter(i=>!i.done).length;}
+function shopAdd(n,a,from){const L=shopList();const k=String(n).toLowerCase().trim();if(!k)return;const ex=L.find(i=>i.n.toLowerCase()===k);
+  if(ex){ex.done=false;if(from&&!(ex.from||[]).includes(from))(ex.from=ex.from||[]).push(from);return;}
+  L.push({id:'s_'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),n:String(n).trim(),a:AISLES.includes(a)?a:'Other',from:from?[from]:[],done:false});}
+function shopAddRecipe(id){const r=RECIPES.find(x=>x.id===id);if(!r)return;r.shop.forEach(s=>shopAdd(s.n,s.a,r.name));save();state.modal='shop';render();}
+function shopAddStaples(){SHOP_STAPLES.forEach(([n,a])=>shopAdd(n,a,'Staples'));save();render();}
+function shopAddTyped(){const el=document.getElementById('sh-new');const v=(el&&el.value||'').trim();if(!v)return;const a=document.getElementById('sh-aisle')?.value||'Other';shopAdd(v,a,'');save();render();setTimeout(()=>{const e=document.getElementById('sh-new');if(e)e.focus();},50);}
+function shopToggle(id){const i=shopList().find(x=>x.id===id);if(i){i.done=!i.done;save();render();}}
+function shopDel(id){state.data.shop.items=shopList().filter(x=>x.id!==id);save();render();}
+function shopClearDone(){state.data.shop.items=shopList().filter(x=>!x.done);save();render();}
+function shopText(){const L=shopList().filter(i=>!i.done);return AISLES.map(a=>{const it=L.filter(i=>i.a===a);return it.length?a.toUpperCase()+'\n'+it.map(i=>'• '+i.n).join('\n'):'';}).filter(Boolean).join('\n\n');}
+function shopShare(){const t=shopText();if(!t){alert('Nothing on the list.');return;}
+  if(navigator.share){navigator.share({title:'Shopping list',text:t}).catch(()=>{});return;}
+  if(navigator.clipboard)navigator.clipboard.writeText(t).then(()=>alert('List copied.')).catch(()=>prompt('Copy your list:',t));else prompt('Copy your list:',t);}
+function renderShopModal(){
+  const L=shopList();
+  const groups=AISLES.map(a=>{const it=L.filter(i=>i.a===a);if(!it.length)return '';
+    return `<div class="db-h">${a}</div>${it.map(i=>`<div class="sh ${i.done?'done':''}"><button class="sh-ck" role="checkbox" aria-checked="${!!i.done}" onclick="shopToggle('${i.id}')">${i.done?ic(IC.check,null,14):''}</button><span class="sh-n" onclick="shopToggle('${i.id}')">${escapeHTML(i.n)}${i.from&&i.from.length?`<i>${escapeHTML(i.from.join(', '))}</i>`:''}</span><button class="mi-x" aria-label="Remove ${escapeHTML(i.n)}" onclick="shopDel('${i.id}')">${ic(IC.x,null,14)}</button></div>`).join('')}`;}).join('');
+  return {title:'Shopping list',body:`
+    <div class="row8" style="margin-bottom:10px"><input id="sh-new" type="text" placeholder="Add an item" style="flex:1;min-width:0" onkeydown="if(event.key==='Enter')shopAddTyped()">
+      <select id="sh-aisle" style="width:120px">${AISLES.map(a=>`<option>${a}</option>`).join('')}</select><button class="btn btn-primary btn-sm" style="width:auto;padding:0 14px" onclick="shopAddTyped()">Add</button></div>
+    <div class="row8" style="margin-bottom:6px"><button class="btn btn-secondary btn-sm" style="flex:1" onclick="shopAddStaples()">+ My staples</button><button class="btn btn-secondary btn-sm" style="flex:1" onclick="state.rxFilter='prep';showModal('recipes')">+ From recipes</button></div>
+    ${L.length?groups:'<div class="empty-state">Empty. Add your staples, or open a recipe and tap "Add to shopping list".</div>'}
+    ${L.length?`<div class="row8" style="margin-top:14px"><button class="btn btn-primary btn-sm" style="flex:1" onclick="shopShare()">Share / copy list</button>${L.some(i=>i.done)?`<button class="btn btn-secondary btn-sm" style="flex:1" onclick="shopClearDone()">Clear checked</button>`:''}</div>`:''}`};
+}
+
+// ── Food library manager ──
+function foodLastMap(){const {last}=foodUse(state.data);return last;}
+function setFoodArch(id,v){const f=foodById(id);if(!f)return;f.arch=v;if(!v)f.keep=true;else delete f.keep;save();render();}
+function renderFoodsModal(){
+  const L=myFoods();const last=foodLastMap();const act=L.filter(foodActive).sort((a,b)=>(last[b.id]||'').localeCompare(last[a.id]||''));const arc=L.filter(f=>!foodActive(f)).sort((a,b)=>a.name.localeCompare(b.name));
+  const row=(f,on)=>`<div class="fd"><div><b>${escapeHTML(f.name)}</b><i>${f.cal} cal · ${f.pro} g / ${escapeHTML(f.unit)}${last[f.id]?` · last ${fmtShort(last[f.id])}`:''}</i></div><button class="pill-btn ${on?'ghost':''}" onclick="setFoodArch('${f.id}',${on?'true':'false'})">${on?'Archive':'Restore'}</button></div>`;
+  return {title:'My foods',body:`<p class="muted" style="margin:-6px 0 10px">Staples show up first when you Weigh &amp; Log. Archived foods are hidden from the list but still searchable — nothing is deleted.</p>
+    <div class="db-h">Staples · ${act.length}</div>${act.map(f=>row(f,true)).join('')}
+    ${arc.length?`<div class="db-h" style="margin-top:14px">Archived · ${arc.length}</div>${arc.map(f=>row(f,false)).join('')}`:''}
+    <button class="link-btn" style="display:block;margin:12px auto 0" onclick="showModal('plate')">‹ Back to Weigh &amp; Log</button>`};
+}
+function plateResults(q){
+  const L=myFoods();const ql=(q||'').toLowerCase().trim();const last=foodLastMap();
+  const list=ql?L.filter(f=>f.name.toLowerCase().includes(ql)).sort((a,b)=>(foodActive(b)?1:0)-(foodActive(a)?1:0)):L.filter(foodActive).sort((a,b)=>(last[b.id]||'').localeCompare(last[a.id]||'')).slice(0,14);
+  if(!list.length)return `<div class="empty-state" style="padding:10px">No match. <span class="edit-link" onclick="showModal('food-new')">Add "${escapeHTML(q)}" ▸</span></div>`;
+  return list.slice(0,14).map(f=>`<div class="pl-food" onclick="plateAdd('${f.id}')"><span>${escapeHTML(f.name)}${foodActive(f)?'':' <em class="arch">archived</em>'}</span><span>${f.cal}·${f.pro}g /${f.unit}</span></div>`).join('');
+}
+function plateAdd(fid){const f=foodById(fid);if(!f)return;if(f.arch){f.arch=false;f.keep=true;}(state.plate=state.plate||[]).push({fid,amt:f.unit==='oz'?'':1});state.plateQ='';save();render();setTimeout(()=>{const els=document.querySelectorAll('.pl-amt');const el=els[els.length-1];if(el)el.focus();},60);}
+const __plateModal13=renderPlateModal;
+renderPlateModal=function(){const x=__plateModal13();const L=myFoods();const a=L.filter(foodActive).length;
+  x.body+=`<button class="link-btn" style="display:block;margin:10px auto 0" onclick="showModal('foods')">Manage my foods · ${a} staples · ${L.length-a} archived</button>`;return x;};
+// Quick add: favorites + what you've actually eaten in the last 6 weeks
+function getQuickMeals(){
+  const favs=(state.data.favorites||[]).map(f=>({name:f.name,calories:f.calories,protein:f.protein,fav:true}));
+  const favNames=new Set(favs.map(f=>f.name.toLowerCase()));const cut=addDays(getToday(),-42);const freq={};
+  Object.entries(state.data.meals).forEach(([day,arr])=>{if(day<cut)return;(arr||[]).forEach(m=>{const key=(m.name||'').trim();if(!key)return;const lk=key.toLowerCase();
+    if(!freq[lk])freq[lk]={name:key,count:0,cal:[],pro:[]};freq[lk].count++;freq[lk].cal.push(m.calories||0);freq[lk].pro.push(m.protein||0);});});
+  const list=Object.values(freq).filter(f=>f.count>=2&&!favNames.has(f.name.toLowerCase())).sort((a,b)=>b.count-a.count).slice(0,8).map(f=>({name:f.name,calories:median(f.cal),protein:median(f.pro),fav:false}));
+  return [...favs,...list].slice(0,12);
+}
+
+// ── Phase 2 card (Progress → Weight) and Today banner ──
+function p2Status(){
+  const c=state.data.config,p=c.p2;if(!p||!p.baseline)return null;
+  const E=sortedWeightEntries().filter(e=>e.date>=p.startDate);if(!E.length)return null;
+  const R=rollingAvgSeries(E,7);const cur=round1(R[R.length-1].avg);
+  const sw=p.startW,base=round1(sw-p.baseLb),stretch=+c.goalWeight||p.stretch;const span=daysBetween(p.startDate,p.end);
+  const lin=(g,d)=>round1(sw-(sw-g)*Math.min(1,Math.max(0,daysBetween(p.startDate,d)/span)));
+  const today=getToday();const day=daysBetween(p.startDate,today)+1;
+  return {p,cur,sw,base,stretch,lin,today,day,lost:round1(sw-cur),baseNow:lin(base,today),stretchNow:lin(stretch,today)};
+}
+function p1Line(){const q=(state.data.config||{}).phase1;if(!q)return '';
+  return `<p class="p1">Phase 1 · ${fmtShort(q.start)} – ${fmtShort(q.end)}: <b>${q.startW} → ${q.low}</b> low (−${round1(q.startW-q.low)} lb)${q.waist0&&q.waist1?` · waist ${q.waist0}" → ${q.waist1}"`:''}. Banked. Phase 2 starts from zero.</p>`;}
+function renderP2Card(){
+  const c=state.data.config,p=c.p2;if(!p)return '';
+  if(!p.baseline)return `<section class="card p2"><div class="sec-h"><h2>Phase 2 · 2027</h2><span>starts ${fmtDate(p.start)}</span></div>
+    <p class="muted">Your first weigh-in on or after ${fmtDate(p.start)} becomes the new start. Goals: <b>−${p.baseLb} lb</b> by Dec 31 (base) and <b>${+c.goalWeight||p.stretch}</b> (stretch).</p>${p1Line()}</section>`;
+  const s=p2Status();if(!s)return '';
+  const pct=g=>Math.max(0,Math.min(100,Math.round((s.sw-s.cur)/(s.sw-g)*100)));
+  const status=s.cur<=s.stretchNow?['Ahead of stretch pace',C2.green]:s.cur<=s.baseNow?['On base pace',C2.accent]:[`${round1(s.cur-s.baseNow)} lb behind base pace`,C2.amber];
+  const roll=rollingAvgSeries(sortedWeightEntries().filter(e=>e.date>=s.p.startDate),7);const at=d=>{const r=[...roll].reverse().find(x=>x.date<=d);return r?round1(r.avg):null;};
+  const CK=[['2027-03-31','Mar 31'],['2027-06-30','Jun 30'],['2027-09-30','Sep 30'],['2027-12-31','Dec 31']];
+  const rows=CK.map(([d,l])=>{const past=s.today>d;const a=past?at(d):null;const b=s.lin(s.base,d),st=s.lin(s.stretch,d);
+    return `<tr><td>${l}</td><td class="mono">${b}</td><td class="mono">${st}</td><td class="mono">${past&&a!=null?`<b style="color:${a<=st?C2.green:a<=b?C2.accent:C2.amber}">${a}</b>`:'—'}</td></tr>`;}).join('');
+  const early=s.day<=14?`<p class="muted" style="margin-top:8px">First two weeks drop fast — that's trip water leaving, not a new normal. Judge your pace from week 3.</p>`:'';
+  return `<section class="card p2"><div class="sec-h"><h2>Phase 2 · 2027</h2><span>day ${s.day} · from ${s.sw} on ${fmtShort(s.p.startDate)}</span></div>
+    <div class="p2-top"><div><span class="lab">Down</span><b class="big34">${s.lost>0?'−':''}${Math.abs(s.lost)}<span> lb</span></b></div><span class="p2-st" style="color:${status[1]};border-color:${status[1]}">${status[0]}</span></div>
+    <div class="tier"><div class="tier-h"><span>Base · −${s.p.baseLb} → ${s.base}</span><span class="mono">${pct(s.base)}%</span></div><div class="bar8"><span style="width:${pct(s.base)}%;background:${C2.accent}"></span></div></div>
+    <div class="tier"><div class="tier-h"><span>Stretch · ${s.stretch}</span><span class="mono">${pct(s.stretch)}%</span></div><div class="bar8"><span style="width:${pct(s.stretch)}%;background:${C2.green}"></span></div></div>
+    <table class="ck"><thead><tr><th>Checkpoint</th><th>Base</th><th>Stretch</th><th>Actual</th></tr></thead><tbody>${rows}</tbody></table>
+    <p class="muted" style="margin-top:8px">Today's marks: base ${s.baseNow}, stretch ${s.stretchNow}. Under 250, let the waist and photos decide the finish line — at 6'5" with real muscle, the look you want may land above 220.</p>${early}${p1Line()}</section>`;
+}
+function renderP2Banner(){
+  const c=state.data.config,p=c.p2;if(!p||!isViewingToday())return '';
+  if(!p.baseline){const n=daysBetween(getToday(),p.start);
+    return `<div class="p2-ban">${ic(IC.flame,C2.yellow,16)}<span><b>${n>1?`Phase 2 starts in ${n} days`:n===1?'Phase 2 starts tomorrow':'Phase 2 starts today'}</b> · ${n<=0?'Weigh in now — it becomes your new start.':`Weigh in ${fmtDate(p.start)} morning. That number becomes your new start.`}</span></div>`;}
+  const s=p2Status();if(!s||s.day>14)return '';
+  return `<div class="p2-ban">${ic(IC.flame,C2.yellow,16)}<span><b>Phase 2 · day ${s.day}</b> · Start ${s.sw}. Protein ${c.proteinTarget} g, cardio ${cardioGoal()}× a week.</span></div>`;
+}
+
+// ── Settings: Phase 2 & daily plan ──
+function renderV14Settings(){
+  const c=state.data.config;
+  return `<section class="card"><div class="card-title">Daily plan</div>
+    <div class="row8"><div class="form-group" style="flex:1"><label for="s-dr">Dinner reserve (cal)</label><input id="s-dr" type="number" inputmode="numeric" value="${+c.dinnerReserve||0}" onchange="state.data.config.dinnerReserve=Math.max(0,+this.value||0);save();render()"></div>
+      <div class="form-group" style="flex:1"><label for="s-cg">Cardio sessions / week</label><input id="s-cg" type="number" inputmode="numeric" value="${cardioGoal()}" onchange="state.data.config.cardioTarget=Math.max(0,Math.min(14,+this.value||0));save();render()"></div></div>
+    <p class="muted">The reserve holds calories for a home-cooked dinner and shows what's left for the rest of the day (0 turns it off).</p>
+    <div class="row8" style="margin-top:10px"><div class="form-group" style="flex:1"><label for="s-pt">Protein target (g)</label><input id="s-pt" type="number" inputmode="numeric" value="${c.proteinTarget}" onchange="state.data.config.proteinTarget=Math.max(40,+this.value||150);save();render()"></div>
+      <div class="form-group" style="flex:1"><label for="s-pg">Program</label><select id="s-pg" onchange="setProgram(this.value)">${Object.entries(PROGRAMS).map(([k,P])=>`<option value="${k}" ${progKey()===k?'selected':''}>${P.label}</option>`).join('')}</select></div></div>
+    <button class="btn btn-secondary btn-sm" style="margin-top:6px" onclick="state.plateReturn=true;showModal('foods')">Manage my foods</button>
+  </section>`;
+}
+
+// Suggested targets never drop protein below your Phase 2 number
+function suggestTargets(dir){
+  const c=state.data.config;const m=maintEstimate();const w=getLatestWeight()||c.startWeight||180;const g=c.goalWeight||w;
+  const r50=x=>Math.round(x/50)*50,r5=x=>Math.round(x/5)*5;const floor=c.p2?(c.p2.protein||190):0;
+  if(dir==='bulk')return {cal:r50(m.v+(c.surplusTarget||300)),pro:Math.max(floor,r5(w*1.0)),m};
+  if(dir==='maintain')return {cal:r50(m.v),pro:Math.max(floor,r5(w*0.8)),m};
+  return {cal:Math.max(c.sex==='f'?1200:1500,r50(m.v-(c.deficitTarget||500))),pro:Math.max(floor,r5(Math.max(g,w*0.8)*0.7)),m};
+}
+GOAL_INFO.cut.b[3]='Lifting stays heavy — your program sets the days';GOAL_INFO.maintain.b[3]=GOAL_INFO.cut.b[3];
+
+// ── Wiring ──
+const __load14=load;
+load=function(){__load14();
+  try{const raw=JSON.parse(localStorage.getItem(STORE_KEY)||'{}');if(raw&&raw.shop&&Array.isArray(raw.shop.items))state.data.shop=raw.shop;}catch(e){}
+  if(!state.data.shop)state.data.shop={items:[]};
+  try{fixData14(state.data);}catch(e){console.warn('LOCK IN: v14 setup skipped',e);}
+  try{pbCustomize();}catch(e){}
+};
+const __render14=render;
+render=function(){try{p2Check();p2Sync();}catch(e){}__render14();};
+const __fuel14=renderFuel;
+renderFuel=function(){const vd=getVD();let h=__fuel14();
+  h=h.replace('<section class="f-acts">',renderDinnerReserve(vd)+'<section class="f-acts">');
+  const n=shopOpenCount();
+  h=h.replace('<section class="t-sec">',`<section class="rx-strip"><button onclick="showModal('recipes')">${ic(IC.fork,C2.amber,18)}<span><b>Recipes &amp; hacks</b><i>${RECIPES.length} recipes · Julia's kitchen</i></span></button><button onclick="showModal('shop')">${ic(IC.check,C2.green,18)}<span><b>Shopping list</b><i>${n?n+' to get':'Plan the week'}</i></span></button></section><section class="t-sec">`);
+  return h;};
+const __today14=renderToday;
+renderToday=function(){const h=__today14();const i=h.indexOf('<section class="t-rings"');if(i<0)return renderP2Banner()+h;const j=h.indexOf('</section>',i)+10;return h.slice(0,j)+renderP2Banner()+renderCardioRow(getVD())+h.slice(j);};
+const __wp14=renderWeightProgress;
+renderWeightProgress=function(){return renderP2Card()+__wp14();};
+const __hs14=headerSub;
+headerSub=function(){const c=state.data.config,p=c.p2;if(!p)return __hs14();
+  if(!p.baseline){const n=daysBetween(getToday(),p.start);return n>1?`Phase 2 starts in ${n} days`:n===1?'Phase 2 starts tomorrow':'Phase 2 starts today';}
+  const s=p2Status();return s?`Phase 2 · day ${s.day}${s.lost>0?` · −${s.lost} lb`:''}`:'Phase 2';};
+const __log14=renderLogSheet;
+renderLogSheet=function(){const x=__log14();
+  const walk=`<button class="log-it" onclick="showModal('walk')"><span class="log-ic" style="color:#FFB547;background:#FFB5471f">${ic(IC.flame,null,20)}</span><span class="log-tx"><b>Cardio</b><span>Walk, bike, stairs</span></span></button>`;
+  x.body=x.body.replace(`<button class="log-it" onclick="setTab('sleep')"`,walk+`<button class="log-it" onclick="setTab('sleep')"`);return x;};
+const __settings14=renderSettings;
+renderSettings=function(){const h=__settings14();const i=h.indexOf('</section>');return i<0?renderV14Settings()+h:h.slice(0,i+10)+renderV14Settings()+h.slice(i+10);};
 
 // ═══════════════════════════════════════════
 // MAIN RENDER (v13 layer above)
