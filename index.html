@@ -2630,6 +2630,9 @@ function renderMission(){
     </div>`:''}
   </div>`;
 }
+function renderMissionPrompt(){
+  return `<button class="card" onclick="state.msSetupOpen=true;render()" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;cursor:pointer;border-color:rgba(255,216,102,.25)"><span style="display:flex;flex-direction:column;gap:2px"><b style="font-size:14px;color:var(--yellow)">Start a Lock-In Mission</b><span style="font-size:12px;color:var(--text2)">A dated reset with a daily checklist that scores itself.</span></span><span style="color:var(--text2);font-size:20px">›</span></button>`;
+}
 function renderMissionSetup(){
   if(state.msHideSetup)return '';
   const today=getToday();
@@ -2644,7 +2647,7 @@ function renderMissionSetup(){
       <div class="form-group"><label>Away to</label><input type="date" id="ms-to"></div>
     </div>
     <button class="btn btn-primary" onclick="startMission()">Start Mission</button>
-    <div style="text-align:center;margin-top:8px"><span class="edit-link" onclick="state.msHideSetup=true;render()">not now</span></div>
+    <div style="text-align:center;margin-top:8px"><span class="edit-link" onclick="state.msSetupOpen=false;render()">not now</span></div>
   </div>`;
 }
 function startMission(){
@@ -2658,7 +2661,7 @@ function startMission(){
 function endMission(){if(!confirm('End this mission? Your logged data stays; only the checklist plan is cleared.'))return;delete state.data.config.mission;save();render();}
 function renderMissionSettings(){
   const m=missionCfg();
-  if(!m)return `<div class="card"><div class="card-title">Lock-In Mission</div><p class="cal-note" style="margin:0 0 10px">No active mission.</p><button class="btn btn-secondary btn-sm" style="width:100%" onclick="state.msHideSetup=false;setTab('today')">Set one up on Today</button></div>`;
+  if(!m)return `<div class="card"><div class="card-title">Lock-In Mission</div><p class="cal-note" style="margin:0 0 10px">No active mission.</p><button class="btn btn-secondary btn-sm" style="width:100%" onclick="state.msSetupOpen=true;setTab('today')">Set one up on Today</button></div>`;
   const upd=(k)=>`onchange="state.data.config.mission.${k}=this.value;save();render()"`;
   return `<div class="card"><div class="card-title">Lock-In Mission</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
@@ -4752,7 +4755,7 @@ function renderToday(){
 }
 function renderMissionStrip(vd){
   const m=missionCfg();
-  if(!m)return isViewingToday()?renderMissionSetup():'';
+  if(!m)return isViewingToday()?(state.msSetupOpen?renderMissionSetup():renderMissionPrompt()):'';
   const mode=missionMode(vd);if(!mode)return '';
   const meta=MODE_META[mode];const end=missionEnd(m);
   const total=daysBetween(m.start,end)+1,dayN=Math.min(total,daysBetween(m.start,vd)+1);
