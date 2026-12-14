@@ -5,7 +5,7 @@
 // Strategy: network-first for the document (so new HTML lands on the
 //   next online load), cache-first for static shell assets.
 // ═══════════════════════════════════════════
-const CACHE='lockin-v14-1';
+const CACHE='lockin-v14-2';
 const SHELL=[
   './',
   './index.html',
