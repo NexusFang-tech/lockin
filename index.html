@@ -6211,7 +6211,11 @@ function renderSuppRow(d){
 }
 // Planned maintenance weeks (Christmas): target goes to maintenance and the cut isn't graded against it
 function breakOn(d){return (state.data.config.breaks||[]).find(b=>b&&b.start&&b.end&&d>=b.start&&d<=b.end)||null;}
-function breakTarget(){const c=state.data.config;let m=null;try{m=maintEstimate();}catch(e){}const t=(window.__calBase!=null?window.__calBase:c.calorieTarget)||2100;const v=m&&m.v?Math.round(m.v/50)*50:t+500;return Math.min(Math.max(v,t),t+800);}
+function breakTarget(){const c=state.data.config;const t=(window.__calBase!=null?window.__calBase:c.calorieTarget)||2100;let v=null;
+  // The scale-based estimate can read low after a trip or logging gap; if it isn't clearly above the cut target, fall back to the body-based burn.
+  try{const m=maintEstimate();if(m&&m.v>=t+300)v=m.v;}catch(e){}
+  if(v==null){try{const pb=physBurn(getToday());if(pb&&pb.tdee>t)v=pb.tdee;}catch(e){}}
+  if(v==null)v=t+500;v=Math.round(v/50)*50;return Math.min(Math.max(v,t+300),t+800);}
 function renderBreakBanner(d){const b=breakOn(d);if(!b)return '';
   return `<div class="p2-ban brk">${ic(IC.flame,C2.green,16)}<span><b>${escapeHTML(b.label||'Maintenance week')}</b> · Target is maintenance (~${fmtN(breakTarget())}). Eat like a normal person, keep protein up, walk. The cut resumes ${fmtDate(addDays(b.end,1))}.</span></div>`;}
 function breakEdit(i,k,v){const B=state.data.config.breaks;if(!B[i])return;B[i][k]=v;save();render();}
